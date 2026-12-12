@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pixelora Studio - Graphic Design, Website Development, MS Office and Video Editing Services.">
+<title>Pixelora Studio | Creative Digital Solutions</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080d1b;color:#fff;line-height:1.6}
+:root{--primary:#8b5cf6;--secondary:#22d3ee;--muted:#aab4ca;--card:#111a2e}
+.container{width:90%;max-width:1150px;margin:auto}
+header{background:rgba(8,13,27,.96);border-bottom:1px solid #26304a;position:sticky;top:0;z-index:10}
+nav{min-height:75px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-size:25px;font-weight:bold;color:white}
+.logo span{color:var(--secondary)}
+nav ul{display:flex;list-style:none;gap:24px}
+nav a{text-decoration:none;color:white;font-size:14px}
+nav a:hover{color:var(--secondary)}
+.hero{padding:100px 0;text-align:center;background:radial-gradient(ellipse at top,#30205e 0%,transparent 65%),#080d1b}
+.tag{color:var(--secondary);letter-spacing:2px;font-size:13px;font-weight:bold}
+.hero h1{font-size:clamp(36px,6vw,65px);line-height:1.2;margin:22px 0}
+.gradient{background:linear-gradient(90deg,#a78bfa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:680px;margin:0 auto 30px}
+.btn{display:inline-block;padding:13px 25px;border-radius:8px;background:linear-gradient(90deg,#7c3aed,#2563eb);color:white;text-decoration:none;font-weight:bold;margin:5px}
+.btn-outline{background:transparent;border:1px solid #65708c}
+section{padding:75px 0}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:34px;margin-bottom:8px}
+.section-title p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--card);padding:25px 20px;border:1px solid #27334d;border-radius:14px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--primary)}
+.card .icon{font-size:35px;margin-bottom:12px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.price{display:block;margin-top:15px;color:var(--secondary);font-weight:bold}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.portfolio-item{min-height:190px;border-radius:13px;padding:25px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(135deg,#402778,#102d50);border:1px solid #35415e}
+.portfolio-item:nth-child(2){background:linear-gradient(135deg,#075985,#164e63)}
+.portfolio-item:nth-child(3){background:linear-gradient(135deg,#9a3412,#451a03)}
+.portfolio-item:nth-child(4){background:linear-gradient(135deg,#334155,#0f172a)}
+.portfolio-item:nth-child(5){background:linear-gradient(135deg,#831843,#4c1d95)}
+.portfolio-item:nth-child(6){background:linear-gradient(135deg,#065f46,#134e4a)}
+.portfolio-item p{color:#dbeafe;font-size:13px}
+.about{background:#0e172a}
+.about-content{max-width:780px;margin:auto;text-align:center}
+.about-content p{color:var(--muted);margin-top:15px}
+.contact-box{background:linear-gradient(135deg,#251b4d,#12304a);border:1px solid #4b4381;padding:45px 20px;border-radius:18px;text-align:center}
+.contact-box p{color:#d0d8e9;margin:15px 0}
+.contact-details{margin:22px auto 8px;display:grid;gap:8px;color:#e5e7eb}
+.contact-details a{color:#fff;text-decoration:none}
+.contact-details a:hover{color:var(--secondary)}
+footer{padding:25px 0;text-align:center;color:var(--muted);border-top:1px solid #26304a;font-size:13px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.portfolio-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){nav{flex-direction:column;padding:15px 0}nav ul{gap:13px;flex-wrap:wrap;justify-content:center}nav a{font-size:12px}.grid,.portfolio-grid{grid-template-columns:1fr}.hero{padding:70px 0}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+  <div class="logo">Pixelora<span>Studio.</span></div>
+  <ul>
+    <li><a href="#home">Home</a></li><li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li><li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="container">
+  <div class="tag">WELCOME TO PIXELORA STUDIO</div>
+  <h1>We Make Your Ideas<br><span class="gradient">Look Professional.</span></h1>
+  <p>हम आपके Business और Creative Ideas को Digital दुनिया में एक नई पहचान देते हैं। Graphic Design, Website Development, MS Office और Video Editing की सेवाएँ एक ही जगह।</p>
+  <a href="#services" class="btn">Explore Services</a>
+  <a href="#contact" class="btn btn-outline">Contact Us</a>
+</div></section>
+
+<section id="services"><div class="container">
+  <div class="section-title"><h2>Our Services</h2><p>हमारी डिजिटल सेवाएँ – आपके बिजनेस के लिए</p></div>
+  <div class="grid">
+    <div class="card"><div class="icon">🎨</div><h3>Graphic Design</h3><p>Professional Logo, Poster, Thumbnail, Visiting Card और Social Media Designs.</p><span class="price">Starting ₹99</span></div>
+    <div class="card"><div class="icon">💻</div><h3>Website Development</h3><p>Business Website, Portfolio Website और Responsive Landing Pages.</p><span class="price">Starting ₹999</span></div>
+    <div class="card"><div class="icon">📊</div><h3>Computer &amp; MS Office</h3><p>Resume, Excel, Data Entry, Word Documents और PowerPoint Presentations.</p><span class="price">Starting ₹99</span></div>
+    <div class="card"><div class="icon">🎬</div><h3>Video Editing</h3><p>YouTube Shorts, Instagram Reels और Business Promotional Videos.</p><span class="price">Starting ₹199</span></div>
+  </div>
+</div></section>
+
+<section id="portfolio"><div class="container">
+  <div class="section-title"><h2>Our Portfolio</h2><p>हमारे Creative Work के उदाहरण</p></div>
+  <div class="portfolio-grid">
+    <div class="portfolio-item"><h3>Logo Design</h3><p>Demo Project – 01</p></div>
+    <div class="portfolio-item"><h3>Social Media Poster</h3><p>Demo Project – 02</p></div>
+    <div class="portfolio-item"><h3>Business Branding</h3><p>Demo Project – 03</p></div>
+    <div class="portfolio-item"><h3>Website Design</h3><p>Demo Project – 04</p></div>
+    <div class="portfolio-item"><h3>Video Editing</h3><p>Demo Project – 05</p></div>
+    <div class="portfolio-item"><h3>Resume &amp; Presentation</h3><p>Demo Project – 06</p></div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="container"><div class="about-content">
+  <div class="tag">ABOUT OUR STUDIO</div><h2>Creative Ideas. Digital Solutions.</h2>
+  <p>Pixelora Studio एक Digital Service Brand है, जिसका उद्देश्य छोटे व्यवसायों, विद्यार्थियों और Content Creators को किफायती डिजिटल सेवाएँ देना है।</p>
+  <p>हमारा फोकस है Quality Work, Creative Design, Professional Service और Customer Satisfaction.</p>
+</div></div></section>
+
+<section id="contact"><div class="container"><div class="contact-box">
+  <h2>Let's Work Together!</h2>
+  <p>क्या आपको Logo, Poster, Website या Video बनवाना है? आज ही हमसे संपर्क करें।</p>
+  <div class="contact-details">
+    <div>WhatsApp: <a href="https://wa.me/918817779664" target="_blank" rel="noopener">+91 8817779664</a></div>
+    <div>Email: <a href="mailto:cstech129@gmail.com">cstech129@gmail.com</a></div>
+  </div>
+  <a class="btn" href="https://wa.me/918817779664?text=Hello%20Pixelora%20Studio%2C%20I%20want%20to%20know%20about%20your%20services." target="_blank" rel="noopener">WhatsApp Us</a>
+  <a class="btn btn-outline" href="mailto:cstech129@gmail.com?subject=Service%20Enquiry">Email Us</a>
+</div></div></section>
+</main>
+<footer><div class="container">
+  <p>© 2026 Pixelora Studio. All Rights Reserved.</p>
+  <p>Creative • Digital • Professional</p>
+</div></footer>
+</body>
+</html>
